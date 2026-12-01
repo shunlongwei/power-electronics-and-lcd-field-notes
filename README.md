@@ -6,6 +6,7 @@ Practical bench verification checklists and field troubleshooting notes for main
 
 - [IGBT Module Offline Multimeter Bench Check](notes/igbt-multimeter-bench-check.md)
 - [Industrial TFT-LCD Interface & Backlight Pre-Power Checklist](notes/industrial-lcd-interface-check.md)
+- [Industrial TFT-LCD CCFL-to-LED Backlight Retrofit Field Checklist](notes/ccfl-to-led-backlight-retrofit-checklist.md)
 
 ## Technical Reference Hub
 
